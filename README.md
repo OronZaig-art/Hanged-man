@@ -1,0 +1,1 @@
+as the name describe its'nt a real hanged man cause i dont know how to make python check for real words alone. because of that it includes every combination of lowercase letters. u got the option to chose the length of the combination and the amount of try u get.
